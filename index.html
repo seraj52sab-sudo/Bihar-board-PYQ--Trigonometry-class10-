@@ -1,0 +1,1211 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><meta name='viewport' content='width=device-width, initial-scale=1'/>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISLAMIA (+2) HIGH SCHOOL - BSEB Class 10 Math Practice</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['\\(', '\\)']],
+                displayMath: [['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                enableMenu: false
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            border: 3px solid #FFD700;
+        }
+        
+        .header {
+            background: linear-gradient(to right, #1a2980, #26d0ce);
+            color: white;
+            padding: 30px 25px;
+            text-align: center;
+            position: relative;
+            border-bottom: 5px solid #FFD700;
+        }
+        
+        .header h1 {
+            font-family: 'Times New Roman', serif;
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+            color: #FFD700;
+        }
+        
+        .header-box {
+            background-color: rgba(255, 255, 255, 0.15);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .header-box h2 {
+            font-size: 28px;
+            margin-bottom: 12px;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+            color: #FFD700;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        .header-box h3 {
+            font-size: 26px;
+            margin-bottom: 12px;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+            color: #00FF7F;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        
+        .header-box p {
+            font-size: 19px;
+            margin: 10px 0;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+            color: #FFFFFF;
+        }
+        
+        .bseb-badge {
+            display: inline-block;
+            background: linear-gradient(to right, #FF512F, #F09819);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 22px;
+            font-weight: 800;
+            margin-bottom: 15px;
+            box-shadow: 0 6px 15px rgba(255, 81, 47, 0.4);
+            border: 2px solid #FFD700;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 35px;
+            margin-top: 30px;
+            font-size: 19px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px 30px;
+            border-radius: 15px;
+            font-weight: 800;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            transition: all 0.4s ease;
+            font-size: 18px;
+            min-width: 280px;
+            justify-content: center;
+        }
+        
+        .contact-item:hover {
+            transform: translateY(-5px) scale(1.03);
+        }
+        
+        .email-contact {
+            background: linear-gradient(to right, #FF416C, #FF4B2B);
+            color: white;
+            border: 3px solid #FFD700;
+        }
+        
+        .mobile-contact {
+            background: linear-gradient(to right, #00C9FF, #92FE9D);
+            color: #000;
+            border: 3px solid #00FF7F;
+            font-weight: 900;
+        }
+        
+        .student-details {
+            padding: 30px;
+            background: linear-gradient(to right, #f8f9fa, #e9ecef);
+            border-bottom: 3px dashed #1a2980;
+        }
+        
+        .input-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+        
+        .input-field {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .input-field label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 700;
+            color: #1a2980;
+            font-size: 18px;
+        }
+        
+        .input-field input {
+            width: 100%;
+            padding: 15px 20px;
+            border: 3px solid #1a2980;
+            border-radius: 12px;
+            font-size: 17px;
+            background-color: #f8f9fa;
+        }
+        
+        .timer-section {
+            padding: 20px 30px;
+            background: linear-gradient(to right, #1a2980, #26d0ce);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #FFD700;
+            color: white;
+        }
+        
+        .timer-label {
+            font-size: 22px;
+            font-weight: bold;
+            color: #FFD700;
+        }
+        
+        .timer {
+            font-size: 36px;
+            font-weight: bold;
+            color: #1a2980;
+            background-color: #FFD700;
+            padding: 15px 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            font-family: 'Courier New', monospace;
+            min-width: 160px;
+            text-align: center;
+            border: 3px solid #1a2980;
+        }
+        
+        .instructions {
+            padding: 25px 30px;
+            background-color: #f0f7ff;
+            border-bottom: 3px solid #1a2980;
+            font-size: 17px;
+        }
+        
+        .instructions h3 {
+            color: #1a2980;
+            margin-bottom: 15px;
+            font-family: 'Times New Roman', serif;
+            font-size: 24px;
+        }
+        
+        .instructions ul {
+            padding-left: 25px;
+        }
+        
+        .instructions li {
+            margin-bottom: 10px;
+            font-size: 17px;
+        }
+        
+        .questions-container {
+            padding: 30px;
+        }
+        
+        .question {
+            margin-bottom: 35px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        
+        .question-text {
+            font-family: 'Times New Roman', serif;
+            font-weight: 600;
+            font-size: 20px;
+            margin-bottom: 20px;
+            color: #1a2980;
+            line-height: 1.9;
+        }
+        
+        .options {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .option {
+            padding: 18px;
+            border: 3px solid #e0e0e0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 17px;
+            background-color: #f9f9f9;
+            display: flex;
+            align-items: center;
+        }
+        
+        .option:hover {
+            background-color: #e3f2fd;
+            border-color: #1a2980;
+            transform: translateY(-3px);
+        }
+        
+        .option.selected {
+            background-color: #bbdefb;
+            border-color: #1a2980;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(26, 41, 128, 0.2);
+        }
+        
+        .submit-section {
+            padding: 30px;
+            text-align: center;
+            background: linear-gradient(to right, #f8f9fa, #e9ecef);
+        }
+        
+        .submit-btn {
+            background: linear-gradient(to right, #1a2980, #26d0ce);
+            color: white;
+            border: none;
+            padding: 20px 50px;
+            font-size: 22px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 25px rgba(26, 41, 128, 0.4);
+            border: 3px solid #FFD700;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(26, 41, 128, 0.6);
+        }
+
+        .topic-label {
+            display: inline-block;
+            background-color: #1a2980;
+            color: #FFD700;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 16px;
+            margin-bottom: 15px;
+            font-weight: 700;
+            border: 2px solid #26d0ce;
+        }
+
+        .result-section, .answer-key, .whatsapp-notification {
+            display: none;
+            padding: 30px;
+            margin: 25px;
+            border-radius: 15px;
+        }
+        
+        .result-section { 
+            background: linear-gradient(to right, #e8f5e9, #c8e6c9); 
+            border-top: 5px solid #4CAF50;
+            border-left: 5px solid #4CAF50;
+        }
+        
+        .answer-key { 
+            background: linear-gradient(to right, #f5f5f5, #e0e0e0); 
+            border-top: 5px solid #1a2980; 
+            border-left: 5px solid #1a2980;
+        }
+        
+        .whatsapp-notification { 
+            background: linear-gradient(to right, #25D366, #128C7E); 
+            color: white; 
+            text-align: center; 
+            border: 3px solid #FFD700;
+        }
+
+        .key-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+            gap: 15px;
+        }
+        
+        .key-item {
+            background: white; 
+            padding: 12px; 
+            border-radius: 8px; 
+            text-align: center; 
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            border: 2px solid #1a2980;
+        }
+
+        @media (max-width: 768px) {
+            .options { grid-template-columns: 1fr; }
+            .key-grid { grid-template-columns: repeat(5, 1fr); }
+            .header h1 { font-size: 28px; }
+            .header-box h2 { font-size: 24px; }
+            .header-box h3 { font-size: 22px; }
+        }
+        
+        @media (max-width: 480px) {
+            .key-grid { grid-template-columns: repeat(3, 1fr); }
+            .contact-item { min-width: 100%; }
+            .timer { font-size: 28px; padding: 12px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>ISLAMIA (+2) HIGH SCHOOL SIMRI BAKHTIYARPUR SAHARSA</h1>
+            <div class="bseb-badge">BSEB PYQ SERIES</div>
+            <div class="header-box">
+                <h2>Class 10 - Mathematics Practice Test</h2>
+                <h3>Chapter: Trigonometry (Part-1)</h3>
+                <p>• Complete Practice Test with 100 Questions</p>
+                <p>• Based on BSEB Previous Year Questions (2010-2025)</p>
+                <p>• Perfect Mathematical Notation with MathJax 3</p>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item email-contact">
+                    <i class="fas fa-envelope" style="font-size: 22px;"></i> 
+                    <span>seraj52.sab@gmail.com</span>
+                </div>
+                <div class="contact-item mobile-contact">
+                    <i class="fas fa-phone" style="font-size: 22px;"></i> 
+                    <span style="font-size: 20px; font-weight: 900;">9576739852</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="student-details">
+            <div class="input-group">
+                <div class="input-field">
+                    <label><i class="fas fa-user"></i> Student Name</label>
+                    <input type="text" id="studentName" placeholder="Enter your full name">
+                </div>
+                <div class="input-field">
+                    <label><i class="fas fa-id-card"></i> Roll Number</label>
+                    <input type="text" id="rollNumber" placeholder="Enter your roll number">
+                </div>
+            </div>
+        </div>
+        
+        <div class="timer-section">
+            <div class="timer-label"><i class="fas fa-clock"></i> Time Remaining:</div>
+            <div class="timer" id="timer">110:00</div>
+        </div>
+        
+        <div class="instructions">
+            <h3><i class="fas fa-info-circle"></i> Instructions:</h3>
+            <ul>
+                <li>Total Questions: 100 | Time: 110 minutes (1 hour 50 minutes)</li>
+                <li>All questions are compulsory.</li>
+                <li>Each question carries 1 mark.</li>
+                <li>Click on your answer choice to select it.</li>
+                <li>Click the "Submit Test" button when finished.</li>
+                <li>You can send your result directly to the teacher via WhatsApp.</li>
+            </ul>
+        </div>
+        
+        <div class="questions-container" id="questionsContainer"></div>
+        
+        <div class="submit-section">
+            <button class="submit-btn" id="submitBtn"><i class="fas fa-paper-plane"></i> Submit Test</button>
+        </div>
+
+        <div class="whatsapp-notification" id="whatsappNotification">
+            <i class="fab fa-whatsapp" style="font-size: 28px;"></i> <span id="whatsappMessage"></span>
+        </div>
+        
+        <div class="result-section" id="resultSection">
+            <h2 style="text-align:center; color: #1a2980; margin-bottom: 25px; font-size: 28px;">Test Result - Trigonometry (Part-1)</h2>
+            <div id="resultDetails"></div>
+            <div style="font-size: 50px; text-align:center; font-weight:bold; margin: 25px; color: #1a2980; text-shadow: 2px 2px 4px rgba(0,0,0,0.1);" id="scoreDisplay"></div>
+            <div id="feedback"></div>
+            <div id="incorrectQuestions" style="margin-top: 25px; padding: 20px; background: #fff3cd; border-radius: 12px; display: none; border: 3px solid #856404;">
+                <h3 style="color: #856404; margin-bottom: 15px; font-size: 22px;"><i class="fas fa-exclamation-triangle"></i> Incorrect Questions:</h3>
+                <div id="incorrectList"></div>
+            </div>
+        </div>
+        
+        <div class="answer-key" id="answerKey">
+            <h3 style="text-align:center; margin-bottom:20px; color: #1a2980; font-size: 26px;">Answer Key</h3>
+            <div class="key-grid" id="keyGrid"></div>
+        </div>
+    </div>
+
+    <script>
+        const questions = [
+            {
+                topic: "Basic Values",
+                question: "निम्नलिखित में किसका मान 1 के बराबर है ?",
+                options: [
+                    "\\(\\sin ^{2} 60^{\\circ}+\\cos 60^{\\circ}\\)",
+                    "\\(\\sin 90^{\\circ} \\times \\cos 90^{\\circ}\\)",
+                    "\\(\\sin ^{2} 60^{\\circ}\\)",
+                    "\\(\\sin 45^{\\circ} \\times \\frac{1}{\\cos 45^{\\circ}}\\)"
+                ],
+                correct: 3
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\cos ^{2} \\mathrm{~A}\\left(1+\\tan ^{2} \\mathrm{~A}\\right)=\\)",
+                options: [
+                    "\\(\\sin ^{2} \\mathrm{~A}\\)",
+                    "\\(\\operatorname{cosec}^{2} \\mathrm{~A}\\)",
+                    "1",
+                    "\\(\\tan ^{2} \\mathrm{~A}\\)"
+                ],
+                correct: 2
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\tan 30^{\\circ}=\\)",
+                options: ["\\(\\sqrt{3}\\)", "\\(\\frac{\\sqrt{3}}{2}\\)", "\\(\\frac{1}{\\sqrt{3}}\\)", "1"],
+                correct: 2
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\cos 60^{\\circ}=\\)",
+                options: ["\\(\\frac{1}{2}\\)", "\\(\\frac{\\sqrt{3}}{3}\\)", "\\(\\frac{1}{\\sqrt{2}}\\)", "1"],
+                correct: 0
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\sin ^{2} 90^{\\circ}-\\tan ^{2} 45^{\\circ}=\\)",
+                options: ["1", "\\(\\frac{1}{2}\\)", "\\(\\frac{1}{\\sqrt{2}}\\)", "0"],
+                correct: 3
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\left(\\sin 30^{\\circ}+\\cos 30^{\\circ}\\right)-\\left(\\sin 60^{\\circ}+\\cos 60^{\\circ}\\right)=\\)",
+                options: ["-1", "0", "1", "2"],
+                correct: 1
+            },
+            {
+                topic: "Identities",
+                question: "\\(7 \\sec ^{2} \\mathrm{~A}-7 \\tan ^{2} \\mathrm{~A}=\\)",
+                options: ["49", "7", "14", "0"],
+                correct: 1
+            },
+            {
+                topic: "Trigonometric Equations",
+                question: "यदि \\(x=a \\cos \\theta\\) और \\(y=b \\sin \\theta\\) तो \\(b^{2} x^{2}+a^{2} y^{2}=\\)",
+                options: ["\\(a^{2} b^{2}\\)", "\\(a b\\)", "\\(a^{4} b^{4}\\)", "\\(a^{2}+b^{2}\\)"],
+                correct: 0
+            },
+            {
+                topic: "Product Values",
+                question: "\\(\\tan 10^{\\circ} \\cdot \\tan 23^{\\circ} \\cdot \\tan 80^{\\circ} \\cdot \\tan 67^{\\circ}=\\)",
+                options: ["0", "1", "\\(\\sqrt{3}\\)", "\\(\\frac{1}{\\sqrt{3}}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Identities",
+                question: "\\(1+\\cot ^{2} \\theta=\\)",
+                options: ["\\(\\sin ^{2} \\theta\\)", "\\(\\operatorname{cosec}^{2} \\theta\\)", "\\(\\tan ^{2} \\theta\\)", "\\(\\sec ^{2} \\theta\\)"],
+                correct: 1
+            },
+            {
+                topic: "Trigonometric Equations",
+                question: "यदि \\(\\cos \\theta+\\cos ^{2} \\theta=1\\) तो \\(\\sin ^{2} \\theta+\\sin ^{4} \\theta\\) का मान है",
+                options: ["-1", "1", "0", "2"],
+                correct: 1
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\frac{1+\\tan ^{2} \\mathrm{~A}}{1+\\cot ^{2} \\mathrm{~A}}=\\)",
+                options: ["\\(\\sec ^{2} \\mathrm{~A}\\)", "-1", "\\(\\cot ^{2} \\mathrm{~A}\\)", "\\(\\tan ^{2} \\mathrm{~A}\\)"],
+                correct: 3
+            },
+            {
+                topic: "Complementary Angles",
+                question: "\\(\\sin \\left(90^{\\circ}-\\mathrm{A}\\right)=\\)",
+                options: ["\\(\\sin \\mathrm{A}\\)", "\\(\\cos \\mathrm{A}\\)", "\\(\\tan \\mathrm{A}\\)", "\\(\\sec \\mathrm{A}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Basic Values",
+                question: "यदि \\(\\alpha=\\beta=60^{\\circ}\\) हो तो \\(\\cos (\\alpha-\\beta)\\) का मान है :",
+                options: ["\\(\\frac{1}{2}\\)", "1", "0", "2"],
+                correct: 1
+            },
+            {
+                topic: "Double Angle",
+                question: "यदि \\(A=30^{\\circ}\\) हो तो \\(\\frac{2 \\tan A}{1-\\tan ^{2} A}\\) का मान है :",
+                options: ["\\(2 \\tan 30^{\\circ}\\)", "\\(\\tan 60^{\\circ}\\)", "\\(2 \\tan 60^{\\circ}\\)", "\\(\\tan 30^{\\circ}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Ratio Values",
+                question: "यदि \\(\\tan \\theta=\\frac{12}{5}\\) हो तो \\(\\sin \\theta\\) का मान है :",
+                options: ["\\(\\frac{5}{12}\\)", "\\(\\frac{12}{13}\\)", "\\(\\frac{5}{13}\\)", "\\(\\frac{12}{5}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Complementary Angles",
+                question: "\\(\\frac{\\cos 59^{\\circ} \\times \\tan 80^{\\circ}}{\\sin 31^{\\circ}} \\times \\frac{\\tan 80^{\\circ}}{\\cot 10^{\\circ}}=\\)",
+                options: ["\\(\\frac{1}{\\sqrt{2}}\\)", "1", "\\(\\frac{\\sqrt{3}}{2}\\)", "\\(\\frac{1}{2}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Trigonometric Equations",
+                question: "यदि \\(\\tan 25^{\\circ} \\times \\tan 65^{\\circ}=\\sin \\mathrm{A}\\) हो तो A का मान है :",
+                options: ["\\(25^{\\circ}\\)", "\\(65^{\\circ}\\)", "\\(90^{\\circ}\\)", "\\(45^{\\circ}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Trigonometric Equations",
+                question: "यदि \\(\\cos \\theta=x\\) तो \\(\\tan \\theta=\\)",
+                options: ["\\(\\frac{\\sqrt{1+x^{2}}}{x}\\)", "\\(\\frac{\\sqrt{1-x^{2}}}{x}\\)", "\\(\\sqrt{1-x^{2}}\\)", "\\(\\frac{x}{\\sqrt{1-x^{2}}}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\left(1-\\cos ^{4} \\theta\\right)=\\)",
+                options: [
+                    "\\(\\cos ^{2} \\theta\\left(1-\\cos ^{2} \\theta\\right)\\)",
+                    "\\(\\sin ^{2} \\theta\\left(1+\\cos ^{2} \\theta\\right)\\)",
+                    "\\(\\sin ^{2} \\theta\\left(1-\\sin ^{2} \\theta\\right)\\)",
+                    "\\(\\sin ^{2} \\theta\\left(1+\\sin ^{2} \\theta\\right)\\)"
+                ],
+                correct: 1
+            },
+            {
+                topic: "Basic Values",
+                question: "निम्नलिखित में किसका मान 1 के बराबर है ?",
+                options: [
+                    "\\(\\sin ^{2} 45^{\\circ}+\\cos ^{2} 45^{\\circ}\\)",
+                    "\\(\\sin 0^{\\circ} \\times \\cos 0^{\\circ}\\)",
+                    "\\(\\cos ^{2} 60^{\\circ}\\)",
+                    "\\(\\sin 30^{\\circ} \\times \\frac{1}{\\cos 30^{\\circ}}\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\left(1+\\tan ^{2} \\theta\\right) \\sin ^{2} \\theta=\\)",
+                options: ["\\(\\cos ^{2} \\theta\\)", "\\(\\cot ^{2} \\theta\\)", "\\(\\tan ^{2} \\theta\\)", "\\(\\sec ^{2} \\theta\\)"],
+                correct: 2
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\tan 45^{\\circ}=\\)",
+                options: ["\\(\\sqrt{3}\\)", "\\(\\frac{1}{\\sqrt{3}}\\)", "1", "\\(\\frac{1}{2}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\sec 60^{\\circ}=\\)",
+                options: ["1", "2", "\\(\\sqrt{2}\\)", "\\(\\frac{1}{\\sqrt{2}}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\sin ^{2} 30^{\\circ}-\\cos ^{2} 60^{\\circ}=\\)",
+                options: ["1", "-1", "0", "2"],
+                correct: 2
+            },
+            {
+                topic: "Complementary Angles",
+                question: "\\(\\tan \\left(90^{\\circ}-x\\right)=\\)",
+                options: ["\\(\\cos x\\)", "\\(\\sin x\\)", "\\(\\cot x\\)", "\\(\\sec x\\)"],
+                correct: 2
+            },
+            {
+                topic: "Difference Formula",
+                question: "यदि \\(\\alpha=60^{\\circ}\\) तथा \\(\\beta=30^{\\circ}\\) हो तो \\(\\sin (\\alpha-\\beta)\\) का मान है",
+                options: ["\\(\\frac{1}{\\sqrt{2}}\\)", "\\(\\frac{1}{2}\\)", "\\(\\frac{\\sqrt{3}}{2}\\)", "1"],
+                correct: 1
+            },
+            {
+                topic: "Basic Values",
+                question: "यदि \\(\\theta=45^{\\circ}\\) हो तो \\(\\tan \\theta+\\cot \\theta\\) का मान है :",
+                options: ["1", "\\(\\frac{1}{\\sqrt{3}}\\)", "2", "\\(\\frac{1}{2}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Double Angle",
+                question: "यदि \\(A=60^{\\circ}\\) हो तो \\(\\frac{2 \\tan A}{1-\\tan ^{2} A}\\) का मान है :",
+                options: ["\\(\\sqrt{3}\\)", "\\(-\\sqrt{3}\\)", "\\(\\frac{1}{\\sqrt{3}}\\)", "\\(-\\frac{1}{\\sqrt{3}}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Ratio Values",
+                question: "यदि \\(\\tan \\theta=\\frac{12}{5}\\) हो तो \\(\\cos \\theta\\) का मान है :",
+                options: ["\\(\\frac{5}{12}\\)", "\\(\\frac{5}{13}\\)", "\\(\\frac{13}{5}\\)", "\\(\\frac{12}{13}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Complementary Angles",
+                question: "\\(\\frac{\\cos 49^{\\circ}}{\\sin 41^{\\circ}} \\times \\frac{\\tan 70^{\\circ}}{\\cot 20^{\\circ}}=\\)",
+                options: ["-1", "0", "1", "2"],
+                correct: 2
+            },
+            {
+                topic: "Trigonometric Equations",
+                question: "यदि \\(\\tan 35^{\\circ} \\times \\tan 55^{\\circ}=\\sin A\\) हो तो \\(A\\) का मान है :",
+                options: ["\\(35^{\\circ}\\)", "\\(55^{\\circ}\\)", "\\(90^{\\circ}\\)", "\\(45^{\\circ}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Trigonometric Equations",
+                question: "यदि \\(\\sin \\theta=P\\) हो तो \\(\\sec \\theta=\\)",
+                options: ["\\(\\sqrt{1+P^{2}}\\)", "\\(\\frac{1}{\\sqrt{1-P^{2}}}\\)", "\\(\\frac{P}{\\sqrt{1-P^{2}}}\\)", "\\(\\frac{1}{\\sqrt{1+P^{2}}}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\left(1+\\cot ^{2} \\theta\\right)\\left(1-\\cos ^{2} \\theta\\right)=\\)",
+                options: ["\\(\\sin ^{2} \\theta\\)", "\\(\\tan ^{2} \\theta\\)", "\\(\\cos ^{2} \\theta\\)", "इनमें से कोई नहीं"],
+                correct: 0
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\frac{\\sqrt{1-\\cos \\theta}}{\\sqrt{1+\\cos \\theta}}=\\)",
+                options: ["\\(\\sec \\theta-\\tan \\theta\\)", "\\(\\cos \\theta-\\sin \\theta\\)", "\\(\\operatorname{cosec} \\theta-\\cot \\theta\\)", "\\(\\tan \\theta-\\cot \\theta\\)"],
+                correct: 2
+            },
+            {
+                topic: "Product Values",
+                question: "\\(\\tan 40^{\\circ} \\cdot \\tan 20^{\\circ} \\cdot \\tan 50^{\\circ} \\cdot \\tan 70^{\\circ}=\\)",
+                options: ["0", "1", "\\(\\sqrt{3}\\)", "\\(\\frac{1}{\\sqrt{3}}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Identities",
+                question: "\\(6 \\sec ^{2} A-6 \\tan ^{2} A=\\)",
+                options: ["36", "6", "12", "0"],
+                correct: 1
+            },
+            {
+                topic: "Trigonometric Equations",
+                question: "यदि \\(a=x \\cos \\theta\\) और \\(b=y \\sin \\theta\\) तो \\(y^{2} a^{2}+x^{2} b^{2}=\\)",
+                options: ["\\(x y\\)", "\\(x^{2} y^{2}\\)", "\\(x^{4} y^{4}\\)", "\\(x^{2}+y^{2}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Sum Formula",
+                question: "\\(\\sin 33^{\\circ} \\cdot \\cos 57^{\\circ}+\\sin 57^{\\circ} \\cdot \\cos 33^{\\circ}=\\)",
+                options: ["0", "1", "-1", "\\(\\frac{1}{2}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Trigonometric Equations",
+                question: "यदि \\(\\sin \\theta+\\sin ^{2} \\theta=1\\) हो तो \\(\\cos ^{2} \\theta+\\cos ^{4} \\theta\\) का मान है :",
+                options: ["-1", "1", "0", "2"],
+                correct: 1
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\frac{\\tan \\theta}{\\sec \\theta-1}+\\frac{\\tan \\theta}{\\sec \\theta+1}=\\)",
+                options: ["\\(2 \\cot \\theta\\)", "\\(2 \\sec \\theta\\)", "\\(2 \\operatorname{cosec} \\theta\\)", "\\(2 \\tan \\theta \\sec \\theta\\)"],
+                correct: 2
+            },
+            {
+                topic: "Ratio Values",
+                question: "\\(\\sin A=\\frac{3}{4}\\) तो \\(\\cos A\\) का मान होगा",
+                options: ["\\(\\frac{4}{3}\\)", "\\(\\frac{\\sqrt{3}}{4}\\)", "\\(\\frac{\\sqrt{4}}{3}\\)", "\\(\\frac{\\sqrt{7}}{4}\\)"],
+                correct: 3
+            },
+            {
+                topic: "Complementary Angles",
+                question: "यदि \\(\\tan A=?\\)",
+                options: [
+                    "\\(\\cot \\left(90^{\\circ}-\\mathrm{A}\\right)\\)",
+                    "\\(\\sec \\left(90^{\\circ}-\\mathrm{A}\\right)\\)",
+                    "\\(\\operatorname{cosec}\\left(90^{\\circ}-\\mathrm{A}\\right)\\)",
+                    "\\(\\cos \\left(90^{\\circ}-\\mathrm{A}\\right)\\)"
+                ],
+                correct: 0
+            },
+            {
+                topic: "Basic Values",
+                question: "यदि \\(\\tan \\theta=\\sqrt{3}\\) तो \\(\\theta\\) का मान है",
+                options: ["\\(90^{\\circ}\\)", "\\(45^{\\circ}\\)", "\\(30^{\\circ}\\)", "\\(60^{\\circ}\\)"],
+                correct: 3
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\frac{\\cos 60^{\\circ}+1}{\\cos 60^{\\circ}-1}\\) का मान डालें।",
+                options: ["-2", "-3", "3", "2"],
+                correct: 1
+            },
+            {
+                topic: "Identities",
+                question: "सही विकल्प चुने- \\(9 \\sec ^{2} A-9 \\tan ^{2} A\\) बराबर है।",
+                options: ["1", "9", "8", "0"],
+                correct: 1
+            },
+            {
+                topic: "Ratio Values",
+                question: "\\(\\sin \\theta=\\frac{3}{5}\\) हो तो \\(\\cos \\theta\\) का मान होगा-",
+                options: ["\\(\\frac{4}{5}\\)", "\\(\\frac{4}{3}\\)", "\\(\\frac{3}{6}\\)", "\\(\\frac{3}{5}\\)"],
+                correct: 0
+            },
+            {
+                topic: "Basic Values",
+                question: "यदि \\(\\sqrt{2} \\cos \\theta=1\\) हो तो \\(\\theta\\) का मान है",
+                options: ["\\(60^{\\circ}\\)", "\\(45^{\\circ}\\)", "\\(30^{\\circ}\\)", "\\(0^{\\circ}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Basic Values",
+                question: "यदि \\(\\sqrt{3} \\sec \\theta=2\\) हो, तो \\(\\theta\\) का मान होगा",
+                options: ["\\(0^{\\circ}\\)", "\\(30^{\\circ}\\)", "\\(45^{\\circ}\\)", "\\(60^{\\circ}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\frac{1+\\tan ^{2} \\mathrm{~A}}{\\operatorname{cosec}^{2} \\mathrm{~A}}=\\)",
+                options: ["\\(\\sec ^{2} \\mathrm{~A}\\)", "\\(\\operatorname{cosec}^{2} \\mathrm{~A}\\)", "\\(\\cot ^{2} \\mathrm{~A}\\)", "\\(\\tan ^{2} \\mathrm{~A}\\)"],
+                correct: 3
+            },
+            {
+                topic: "Basic Values",
+                question: "निम्नलिखित में से \\(\\sqrt{2}\\) किसके बराबर है ?",
+                options: ["\\(\\tan 60^{\\circ}\\)", "\\(\\cos 45^{\\circ}\\)", "\\(\\sin 30^{\\circ}\\)", "\\(\\frac{1}{\\sin 45^{\\circ}}\\)"],
+                correct: 3
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\frac{1}{\\sqrt{3}}\\) किसका मान है ?",
+                options: ["\\(\\sin \\frac{\\pi}{3}\\)", "\\(6 \\cot \\frac{\\pi}{3}\\)", "\\(\\tan \\frac{\\pi}{6}\\)", "\\(\\cos \\frac{\\pi}{6}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(3 \\theta=90^{\\circ}\\) तो \\(\\cos \\theta=?\\)",
+                options: ["\\(\\frac{1}{2}\\)", "\\(\\frac{\\sqrt{3}}{2}\\)", "\\(\\frac{1}{\\sqrt{2}}\\)", "\\(\\frac{2}{\\sqrt{3}}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Complementary Angles",
+                question: "यदि \\(\\mathrm{A}+\\mathrm{B}=90^{\\circ}\\) तो \\(\\cos \\mathrm{A}\\) बराबर होगा।",
+                options: ["\\(\\cos \\mathrm{B}\\)", "\\(\\sin \\mathrm{A}\\)", "\\(\\sin \\mathrm{B}\\)", "\\(\\cos \\mathrm{A}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\frac{1+\\cot ^{2} \\mathrm{~A}}{1+\\tan ^{2} \\mathrm{~A}}\\) बराबर है।",
+                options: ["\\(\\sec ^{2} \\mathrm{~A}\\)", "\\(\\operatorname{cosec}^{2} \\mathrm{~A}\\)", "\\(\\cot ^{2} \\mathrm{~A}\\)", "\\(\\tan ^{2} \\mathrm{~A}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\frac{\\sec ^{2} \\mathrm{~A}}{1+\\cot ^{2} \\mathrm{~A}}\\) बराबर है-",
+                options: ["\\(\\sec ^{2} \\mathrm{~A}\\)", "\\(\\operatorname{cosec}^{2} \\mathrm{~A}\\)", "\\(\\cot ^{2} \\mathrm{~A}\\)", "\\(\\tan ^{2} \\mathrm{~A}\\)"],
+                correct: 3
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\frac{1+\\tan ^{2} \\mathrm{~A}}{\\operatorname{cosec}^{2} \\mathrm{~A}}=?\\)",
+                options: ["\\(\\sec ^{2} \\mathrm{~A}\\)", "\\(\\operatorname{cosec}^{2} \\mathrm{~A}\\)", "\\(\\cot ^{2} \\mathrm{~A}\\)", "\\(\\tan ^{2} \\mathrm{~A}\\)"],
+                correct: 3
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\sec ^{2} \\theta-1\\) का मान है",
+                options: ["\\(\\operatorname{cosec}^{2} \\mathrm{~A}\\)", "\\(\\sin ^{2} \\theta\\)", "\\(\\tan ^{2} \\mathrm{~A}\\)", "\\(\\cot ^{2} \\theta\\)"],
+                correct: 2
+            },
+            {
+                topic: "Basic Definitions",
+                question: "\\(\\sin \\theta\\) बराबर है -",
+                options: ["\\(1+\\tan ^{2} \\theta\\)", "\\(\\frac{1}{\\cos e \\theta}\\)", "\\(\\frac{1}{\\cos \\theta}\\)", "\\(\\sec ^{2} \\theta^{-1}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\frac{1}{\\sqrt{3}}\\) बराबर है :-",
+                options: ["\\(\\tan 60^{\\circ}\\)", "\\(\\tan 45^{\\circ}\\)", "\\(\\tan 30^{\\circ}\\)", "\\(\\sin 30^{\\circ}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Identities",
+                question: "\\(1+\\tan ^{2} \\theta\\) का मान है।",
+                options: ["\\(\\sec ^{2} \\theta\\)", "\\(\\operatorname{cosec}^{2} \\theta\\)", "\\(\\tan ^{2} \\theta\\)", "\\(\\cot ^{2} \\theta\\)"],
+                correct: 0
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\tan \\frac{\\pi}{2}\\) का मान है-",
+                options: ["0", "\\(\\sqrt{3}\\)", "\\(\\frac{1}{\\sqrt{3}}\\)", "\\(\\infty\\)"],
+                correct: 3
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\frac{\\sin \\frac{\\pi}{4}-\\cos \\frac{\\pi}{4}}{[B)}\\) का मान है",
+                options: ["2", "0", "-1", "1"],
+                correct: 1
+            },
+            {
+                topic: "Basic Values",
+                question: "किसका मान शून्य के बराबर है",
+                options: ["\\(\\sin 90^{\\circ}\\)", "\\(\\cos 90^{\\circ}\\)", "\\(\\sin 80^{\\circ}\\)", "\\(\\tan 30^{\\circ}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\cos 90^{\\circ}=?\\)",
+                options: ["1", "0", "-1", "\\(\\frac{1}{2}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\frac{1+\\tan ^{2} \\theta}{\\operatorname{cosec}^{2} \\theta}=?\\)",
+                options: ["\\(\\sec ^{2} \\theta\\)", "\\(\\tan ^{2} \\theta\\)", "\\(\\cot ^{2} \\theta\\)", "\\(\\sin ^{2} \\theta\\)"],
+                correct: 1
+            },
+            {
+                topic: "Complementary Angles",
+                question: "\\(\\frac{\\sin 50^{\\circ}}{\\cos 40^{\\circ}}\\) का मान है",
+                options: ["2", "1", "0", "4"],
+                correct: 1
+            },
+            {
+                topic: "Trigonometric Equations",
+                question: "यदि \\(\\sqrt{3} \\tan \\theta=3 \\sin \\theta-\\cos \\theta\\) तो \\(\\sin \\theta-\\cos \\theta\\) का मान है",
+                options: ["\\(\\sqrt{3}\\)", "\\(\\frac{2}{3}\\)", "\\(\\frac{1}{3}\\)", "\\(\\frac{1}{\\sqrt{3}}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Trigonometric Equations",
+                question: "\\(7 \\sin ^{2} \\theta+3 \\cos ^{2} \\theta=4\\) तो \\(\\sec \\theta+\\operatorname{cosec} \\theta\\) का मान है",
+                options: ["\\(\\frac{2}{\\sqrt{3}}-2\\)", "\\(\\frac{2}{\\sqrt{3}}+2\\)", "\\(\\frac{2}{\\sqrt{3}}\\)", "\\(\\frac{\\sqrt{3}}{2}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Ratio Values",
+                question: "यदि \\(5 \\cot \\theta=3\\) तो \\(\\frac{5 \\sin \\theta-3 \\cos \\theta}{4 \\sin \\theta+3 \\cos \\theta}\\) का मान है",
+                options: ["\\(\\frac{11}{8}\\)", "\\(\\frac{16}{29}\\)", "\\(\\frac{14}{27}\\)", "\\(\\frac{11}{29}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Double Angle",
+                question: "\\(\\frac{2 \\tan 30^{\\circ}}{1-\\tan ^{2} 30^{\\circ}}=?\\)",
+                options: ["\\(\\sin 60^{\\circ}\\)", "\\(\\cos 60^{\\circ}\\)", "\\(\\tan 60^{\\circ}\\)", "\\(\\sec 60^{\\circ}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Complementary Angles",
+                question: "यदि \\(\\sec A=\\operatorname{cosec} B=\\frac{13}{12}\\) तो \\(A+B\\) का मान है",
+                options: ["0", "\\(>90^{\\circ}\\)", "\\(90^{\\circ}\\)", "\\(<90^{\\circ}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Sum Formula",
+                question: "यदि \\(\\tan (\\alpha+\\beta)=\\sqrt{3}\\) और \\(\\tan \\alpha=\\frac{1}{\\sqrt{3}}\\) तो \\(\\tan \\beta\\) का मान है।",
+                options: ["\\(\\frac{1}{6}\\)", "\\(\\frac{1}{7}\\)", "\\(\\frac{1}{\\sqrt{3}}\\)", "\\(\\frac{7}{6}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Triangle Properties",
+                question: "यदि \\(\\triangle \\mathrm{ABC}\\) में \\(\\angle \\mathrm{A}\\) तथा \\(\\angle \\mathrm{B}\\) पूरक है तो \\(\\cot \\mathrm{C}\\) का मान है।",
+                options: ["\\(\\frac{1}{\\sqrt{3}}\\)", "0", "1", "\\(\\sqrt{3}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Product Values",
+                question: "\\(\\tan 15^{\\circ} \\cdot \\tan 20^{\\circ} \\cdot \\tan 70^{\\circ} \\cdot \\tan 75^{\\circ}\\) का मान है",
+                options: ["-1", "2", "0", "1"],
+                correct: 3
+            },
+            {
+                topic: "Angle Conversion",
+                question: "यदि \\(\\sin x^{\\circ}=\\sin \\alpha\\) तो \\(\\alpha\\) है -",
+                options: ["\\(\\frac{180}{\\pi}\\)", "\\(\\frac{\\pi}{270^{\\circ}}\\)", "\\(\\frac{270^{\\circ}}{\\pi}\\)", "\\(\\frac{\\pi x^{\\circ}}{180^{\\circ}}\\)"],
+                correct: 3
+            },
+            {
+                topic: "Basic Definitions",
+                question: "निम्नलिखित में से कौन \\(\\cos \\theta\\) के बराबर है -",
+                options: ["\\(\\frac{\\sin \\theta}{\\cos \\theta}\\)", "\\(\\frac{\\cos \\theta}{\\sin \\theta}\\)", "\\(\\frac{1}{\\sec \\theta}\\)", "\\(\\frac{1}{\\sin \\theta}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Ratio Values",
+                question: "यदि \\(5 \\cos \\theta=3\\) तो \\(3 \\tan \\theta\\) का मान होगा",
+                options: ["3", "5", "4", "7"],
+                correct: 2
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\sin ^{2} \\theta+\\cos ^{2} \\theta=?\\)",
+                options: ["1", "2", "0", "-1"],
+                correct: 0
+            },
+            {
+                topic: "Ratio Values",
+                question: "यदि \\(\\tan \\theta=3 / 4\\) हो तो \\(\\sin \\theta\\) का मान है",
+                options: ["\\(4 / 5\\)", "\\(3 / 3\\)", "\\(\\frac{4}{5}\\)", "\\(3 / 5\\)"],
+                correct: 3
+            },
+            {
+                topic: "Ratio Values",
+                question: "यदि \\(15 \\cot A=8\\) तो \\(\\sin A\\) का मान है",
+                options: ["\\(\\frac{15}{17}\\)", "\\(\\frac{17}{15}\\)", "\\(\\frac{17}{8}\\)", "\\(\\frac{8}{17}\\)"],
+                correct: 0
+            },
+            {
+                topic: "Double Angle",
+                question: "यदि \\(\\cos A=\\frac{1}{2}\\) हो तो \\(1-2 \\cos ^{2} A\\) का मान है",
+                options: ["\\(\\frac{1}{2}\\)", "\\(7 / 3\\)", "\\(\\frac{1}{4}\\)", "\\(\\frac{1}{3}\\)"],
+                correct: 0
+            },
+            {
+                topic: "Identities",
+                question: "\\(\\tan ^{2} \\theta-\\sec ^{2} \\theta\\) का मान है",
+                options: ["1", "0", "2", "-1"],
+                correct: 3
+            },
+            {
+                topic: "Identities",
+                question: "निम्न में कौन \\(\\cos \\theta\\) के बराबर है -",
+                options: ["\\(\\sqrt{\\sin ^{2} 2-1}\\)", "\\(\\sqrt{1-\\sin ^{2} \\theta}\\)", "\\(\\sqrt{1+\\sin ^{2} \\theta}\\)", "\\(\\sqrt{1-\\cos ^{2} \\theta}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Complementary Angles",
+                question: "\\(\\cos \\left(90^{\\circ}-A\\right)=?\\)",
+                options: ["\\(\\cot A\\)", "\\(\\sin A\\)", "\\(\\tan A\\)", "\\(\\sec A\\)"],
+                correct: 1
+            },
+            {
+                topic: "Triangle Properties",
+                question: "यदि \\(A, B, C\\) किसी \\(\\Delta\\) के कोण हो तो \\(\\sin \\frac{B+C}{2}\\) बराबर है-",
+                options: ["\\(\\tan 4 / 3\\)", "\\(\\sin 4 / 2\\)", "\\(\\cos 4 / 2\\)", "\\(\\sec 4 / 2\\)"],
+                correct: 2
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\tan ^{2} 60^{\\circ}\\) का मान है-",
+                options: ["1", "3", "\\(\\frac{1}{\\sqrt{3}}\\)", "\\(\\frac{1}{3}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Complementary Angles",
+                question: "\\(\\cot \\left(90^{\\circ}-\\theta\\right)\\) बराबर है-",
+                options: ["\\(\\operatorname{cosec} \\theta\\)", "\\(\\tan \\theta\\)", "\\(\\sec \\theta\\)", "\\(\\cos \\theta\\)"],
+                correct: 1
+            },
+            {
+                topic: "Basic Values",
+                question: "\\(\\operatorname{cosec} 45^{\\circ}\\) का मान है-",
+                options: ["2", "\\(\\frac{1}{\\sqrt{2}}\\)", "\\(\\sqrt{2}\\)", "\\(\\frac{1}{\\sqrt{2}}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Basic Values",
+                question: "यदि \\(\\sin \\theta=\\cos \\theta\\) तो \\(\\theta\\) किमर्क बराबर है-",
+                options: ["\\(45^{\\circ}\\)", "\\(30^{\\circ}\\)", "\\(90^{\\circ}\\)", "\\(60^{\\circ}\\)"],
+                correct: 0
+            },
+            {
+                topic: "Complementary Angles",
+                question: "\\(\\frac{\\sin 18^{\\circ}}{\\cos 72^{\\circ}}=?\\)",
+                options: ["0", "1", "-1", "\\(\\infty\\)"],
+                correct: 1
+            },
+            {
+                topic: "Complementary Angles",
+                question: "\\(\\frac{\\tan 65^{\\circ}}{\\cot 25^{\\circ}}=?\\)",
+                options: ["1", "-1", "0", "\\(\\frac{1}{2}\\)"],
+                correct: 0
+            },
+            {
+                topic: "Complementary Angles",
+                question: "\\(\\operatorname{cosec}\\left(90-\\theta\\right) \\sin \\left(90^{\\circ}-\\theta\\right)\\) किमर्क बराबर है ?",
+                options: ["1", "-1", "0", "\\(\\frac{1}{2}\\)"],
+                correct: 0
+            },
+            {
+                topic: "Basic Definitions",
+                question: "निम्नलिखित में कौन \\(\\operatorname{cosec} \\theta\\) के बराबर है ?",
+                options: ["\\(\\frac{\\cos \\theta}{\\sin \\theta}\\)", "\\(\\frac{1}{\\sec \\theta}\\)", "\\(\\frac{1}{\\sin \\theta}\\)", "\\(\\frac{\\sin \\theta}{\\cos \\theta}\\)"],
+                correct: 2
+            },
+            {
+                topic: "Ratio Values",
+                question: "यदि \\(2 \\sin \\theta=1\\) तो \\(3 \\cot ^{2} \\theta+3\\) का मान होगा",
+                options: ["12", "15", "9", "8"],
+                correct: 0
+            },
+            {
+                topic: "Ratio Values",
+                question: "यदि \\(\\sec \\theta=\\frac{13}{12}\\) तो \\(\\cot \\theta\\) बराबर है",
+                options: ["\\(\\frac{5}{12}\\)", "\\(\\frac{5}{13}\\)", "\\(\\frac{12}{5}\\)", "\\(13 / 5\\)"],
+                correct: 2
+            },
+            {
+                topic: "Ratio Values",
+                question: "यदि \\(\\tan \\theta=\\frac{8}{15}\\) तो \\(\\operatorname{cosec} \\theta\\) बराबर है",
+                options: ["\\(\\frac{17}{8}\\)", "\\(\\frac{8}{17}\\)", "\\(\\frac{15}{17}\\)", "\\(\\frac{17}{15}\\)"],
+                correct: 3
+            },
+            {
+                topic: "Ratio Values",
+                question: "यदि \\(\\operatorname{cosec} \\theta=\\sqrt{10}\\) हो तो \\(\\sec \\theta=?\\)",
+                options: ["\\(\\frac{3}{\\sqrt{10}}\\)", "\\(\\frac{\\sqrt{10}}{3}\\)", "\\(\\frac{1}{\\sqrt{10}}\\)", "\\(\\frac{2}{\\sqrt{10}}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Basic Definitions",
+                question: "\\(\\sec \\theta=?\\)",
+                options: ["\\(\\frac{\\cos \\theta}{\\sin \\theta}\\)", "\\(\\frac{1}{\\cos \\theta}\\)", "\\(\\frac{1}{\\sin \\theta}\\)", "\\(\\frac{\\sin \\theta}{\\cos \\theta}\\)"],
+                correct: 1
+            },
+            {
+                topic: "Trigonometric Equations",
+                question: "\\(3 \\cos \\theta=2\\) हो, तो \\(2 \\sec ^{2}+\\theta 2 \\tan ^{2} \\theta-7\\) का मान है।",
+                options: ["0", "1", "3", "4"],
+                correct: 0
+            }
+        ];
+
+        let timeLeft = 110 * 60;
+        let userAnswers = new Array(questions.length).fill(null);
+
+        function renderQuestions() {
+            const container = document.getElementById('questionsContainer');
+            questions.forEach((q, i) => {
+                const div = document.createElement('div');
+                div.className = 'question';
+                div.innerHTML = `
+                    <div class="topic-label">${q.topic}</div>
+                    <div class="question-text">
+                        <span style="background:#1a2980; color:#FFD700; padding:3px 12px; border-radius:50%; margin-right:15px; font-weight:bold;">${i+1}</span>
+                        ${q.question}
+                    </div>
+                    <div class="options">
+                        ${q.options.map((opt, oi) => `
+                            <div class="option" onclick="selectOption(${i}, ${oi}, this)">
+                                ${String.fromCharCode(65+oi)}) ${opt}
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+                container.appendChild(div);
+            });
+            if (window.MathJax) MathJax.typeset();
+        }
+
+        function selectOption(qi, oi, el) {
+            const opts = el.parentElement.querySelectorAll('.option');
+            opts.forEach(o => o.classList.remove('selected'));
+            el.classList.add('selected');
+            userAnswers[qi] = oi;
+        }
+
+        function startTimer() {
+            const timerEl = document.getElementById('timer');
+            const interval = setInterval(() => {
+                timeLeft--;
+                let m = Math.floor(timeLeft/60), s = timeLeft%60;
+                timerEl.textContent = `${m.toString().padStart(2,'0')}:${s.toString().padStart(2,'0')}`;
+                if (timeLeft <= 0) { clearInterval(interval); submitTest(); }
+            }, 1000);
+        }
+
+        function submitTest() {
+            let score = 0;
+            let incorrectQs = [];
+            
+            questions.forEach((q, i) => { 
+                if(userAnswers[i] === q.correct) {
+                    score++; 
+                } else {
+                    incorrectQs.push(i+1);
+                }
+            });
+            
+            document.getElementById('resultSection').style.display = 'block';
+            document.getElementById('answerKey').style.display = 'block';
+            document.getElementById('scoreDisplay').textContent = `${score} / 100`;
+            
+            const percentage = ((score / 100) * 100).toFixed(2);
+            let feedback = "";
+            
+            if (percentage >= 90) {
+                feedback = "<p style='color:#2E7D32; text-align:center; font-weight:bold; font-size:22px;'><i class='fas fa-trophy'></i> Outstanding! You have mastered Trigonometry!</p>";
+            } else if (percentage >= 75) {
+                feedback = "<p style='color:#388E3C; text-align:center; font-weight:bold; font-size:22px;'><i class='fas fa-star'></i> Excellent! Strong command over trigonometric concepts.</p>";
+            } else if (percentage >= 60) {
+                feedback = "<p style='color:#F57C00; text-align:center; font-weight:bold; font-size:22px;'><i class='fas fa-check-circle'></i> Good! Keep practicing for perfection.</p>";
+            } else if (percentage >= 40) {
+                feedback = "<p style='color:#D32F2F; text-align:center; font-weight:bold; font-size:22px;'><i class='fas fa-book'></i> Needs Improvement! Review trigonometric identities and values.</p>";
+            } else {
+                feedback = "<p style='color:#B71C1C; text-align:center; font-weight:bold; font-size:22px;'><i class='fas fa-exclamation-circle'></i> Requires Serious Revision! Study the chapter thoroughly.</p>";
+            }
+            
+            document.getElementById('feedback').innerHTML = feedback;
+            
+            if(incorrectQs.length > 0) {
+                document.getElementById('incorrectQuestions').style.display = 'block';
+                document.getElementById('incorrectList').innerHTML = `
+                    <p style="font-size:18px;"><strong>Total Incorrect:</strong> ${incorrectQs.length} questions</p>
+                    <p style="font-size:18px;"><strong>Question Numbers:</strong> ${incorrectQs.join(', ')}</p>
+                    <p style="font-size:18px;"><strong>Percentage:</strong> ${percentage}%</p>
+                    <p style="font-size:18px;"><strong>Accuracy:</strong> ${100 - incorrectQs.length}%</p>
+                `;
+            }
+            
+            const keyGrid = document.getElementById('keyGrid');
+            keyGrid.innerHTML = '';
+            questions.forEach((q, i) => {
+                keyGrid.innerHTML += `<div class="key-item">Q${i+1}: ${String.fromCharCode(65+q.correct)}</div>`;
+            });
+
+            const name = document.getElementById('studentName').value || "Student";
+            const roll = document.getElementById('rollNumber').value || "N/A";
+
+            const msg = `*ISLAMIA (+2) HIGH SCHOOL SIMRI BAKHTIYARPUR SAHARSA*\n\n*BSEB PYQ SERIES - Mathematics Practice Test Result*\n*Chapter: Trigonometry (Part-1)*\n\n*Student:* ${name}\n*Roll No:* ${roll}\n*Score:* ${score}/100\n*Percentage:* ${percentage}%\n*Incorrect Questions:* ${incorrectQs.length > 0 ? incorrectQs.join(', ') : 'None'}\n*Teacher's Feedback:* ${feedback.replace(/<[^>]*>/g, '')}\n\n────────────────────\n*From:* Md Seraj Ahmad (TGT Math Teacher ISLAMIA +2 High School Simri Bakhtiyarpur Saharsa)\n\n*Email:* seraj52.sab@gmail.com\n*Mobile:* 9576739852\n────────────────────\nFor any queries, please contact directly.`;
+
+            const waUrl = `https://wa.me/9576739852?text=${encodeURIComponent(msg)}`;
+            document.getElementById('whatsappNotification').style.display = 'block';
+            document.getElementById('whatsappMessage').innerHTML = `<a href="${waUrl}" target="_blank" style="color:white; text-decoration:underline; font-weight:bold; font-size:20px;">Click here to send result to Teacher via WhatsApp</a>`;
+            
+            window.scrollTo(0, document.body.scrollHeight);
+        }
+
+        window.onload = () => { 
+            renderQuestions(); 
+            startTimer(); 
+            document.getElementById('submitBtn').onclick = submitTest; 
+        };
+    </script>
+</body>
+</html>
